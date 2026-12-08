@@ -628,19 +628,19 @@ Der Fahrer wird abschließend mit seinem Ergebnis zurückgeben, sodass am Ende e
 ### 10.3.4 Auswertung des Rennergebnisses und Punkte
 Die aus dem letzten Kapitel berechnete Liste wird nun sortiert. Da aber der niedriste Wert ganz vorne ist, aber derjenige mit dem höchsten Rennergebnis gewinnt, muss die Liste nun umgedreht (reversed) werden.
 
-Anschließend werden Punkte vergeben. Dabei erhält:
-Platz 1: 20 Punkte
-Platz 2: 18 Punkte
-Platz 3: 15 Punkte
-Platz 4: 14 Punkte
-Platz 5: 12 Punkte
-Platz 6: 10 Punkte
-Platz 7: 8 Punkte
-Platz 8: 5 Punkte
-Platz 9: 4 Punkte
-Platz 10: 2 Punkte
-Platz 11: 1 Punkt
-alle weiteren Ränge: 0 Punkte
+Anschließend werden Punkte vergeben. Dabei erhält:  
+Platz 1: 20 Punkte   
+Platz 2: 18 Punkte  
+Platz 3: 15 Punkte  
+Platz 4: 14 Punkte  
+Platz 5: 12 Punkte  
+Platz 6: 10 Punkte  
+Platz 7: 8 Punkte  
+Platz 8: 5 Punkte  
+Platz 9: 4 Punkte  
+Platz 10: 2 Punkte  
+Platz 11: 1 Punkt  
+alle weiteren Ränge: 0 Punkte  
 
 #### persistente Speicherung der Gesamtpunktzahl
 Ein Problem stellt die Funktion dar. Da Mebe eher rekursiv arbeitet und die eben ermittelten Daten aber nur lokal vorliegen, ist nun eine Mechanik notwendig, damit Mebe sich die Gesamtpunktzahl merken kann.
